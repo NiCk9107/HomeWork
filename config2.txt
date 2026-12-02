@@ -1,0 +1,9 @@
+base is 100
+name is "app"
+
+title = $name$
+level = $base * 3 - 50$
+ids = #(1, 2, $base + 5$)
+modes = #()
+msg = $concat("name=", "app")$
+neg = -42

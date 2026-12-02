@@ -1,0 +1,10 @@
+server is "192.168.1.1"
+port is 8080
+
+host = $server$
+port = $port + 1$
+timeout = 30
+retries = -3
+tags = #("web", "api", "prod")
+ports = #(80, 443, $port * 2$)
+greeting = $concat("hello, ", server)$
